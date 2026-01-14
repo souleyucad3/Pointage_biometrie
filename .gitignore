@@ -1,0 +1,63 @@
+# Backend Laravel
+backend_app/backend_presence/vendor/
+backend_app/backend_presence/node_modules/
+backend_app/backend_presence/.env
+backend_app/backend_presence/.env.backup
+backend_app/backend_presence/.phpunit.result.cache
+backend_app/backend_presence/storage/*.key
+backend_app/backend_presence/storage/logs/*.log
+backend_app/backend_presence/bootstrap/cache/*.php
+
+# Frontend Flutter
+Frontend/.dart_tool/
+Frontend/.packages
+Frontend/.pub-cache/
+Frontend/.pub/
+Frontend/build/
+Frontend/.flutter-plugins
+Frontend/.flutter-plugins-dependencies
+Frontend/*.iml
+Frontend/.idea/
+Frontend/.metadata
+
+# Android
+Frontend/android/.gradle/
+Frontend/android/local.properties
+Frontend/android/app/build/
+Frontend/android/build/
+Frontend/android/*.iml
+
+# iOS
+Frontend/ios/Pods/
+Frontend/ios/.symlinks/
+Frontend/ios/Flutter/flutter_export_environment.sh
+Frontend/ios/Flutter/ephemeral/
+
+# macOS
+Frontend/macos/Flutter/ephemeral/
+Frontend/macos/Pods/
+
+# Windows
+Frontend/windows/flutter/ephemeral/
+
+# Linux
+Frontend/linux/flutter/ephemeral/
+
+# Web
+Frontend/web/.dart_tool/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
